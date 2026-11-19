@@ -1,0 +1,18 @@
+/* styles.css */
+
+.profile-section {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.profile-photo {
+    width: 250px; /* Adjust the width as needed */
+    height: auto; /* Maintain aspect ratio */
+    margin-right: 20px;
+    border-radius: 10%;
+}
+
+.profile-description {
+    max-width: 800px; /* Adjust the max-width as needed */
+}
