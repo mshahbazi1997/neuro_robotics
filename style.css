@@ -1,0 +1,89 @@
+/* Same font as the old site (tufteSans.css): Gill Sans, falling back to Calibri */
+
+html {
+    font-size: 15px;
+}
+
+body {
+    margin: 0;
+    background-color: #fffff8;
+    color: #111;
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, sans-serif;
+    letter-spacing: .03em;
+}
+
+main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 4rem 16px 5rem;
+}
+
+h1 {
+    margin: 0 0 4rem;
+}
+
+.logo {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+h2 {
+    font-style: italic;
+    font-weight: 400;
+    font-size: 2.2rem;
+    line-height: 1;
+    margin: 0 0 1.2rem;
+}
+
+.team {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 1.4rem;
+}
+
+.team li {
+    display: grid;
+    grid-template-columns: 13rem 1fr auto;
+    gap: .2rem 1.5rem;
+    align-items: baseline;
+    padding: 1rem 0;
+    border-top: 1px solid #e3e1d5;
+}
+
+.team li:last-child {
+    border-bottom: 1px solid #e3e1d5;
+}
+
+.name {
+    color: #0e1a2b;
+}
+
+a {
+    color: #0e1a2b;
+    text-decoration: underline;
+    text-decoration-color: #b9bfc8;
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
+}
+
+a:hover {
+    color: #2b9546;
+    text-decoration-color: currentColor;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding-top: 2.5rem;
+    }
+
+    h1 {
+        margin-bottom: 2.5rem;
+    }
+
+    .team li {
+        grid-template-columns: 1fr;
+    }
+}
